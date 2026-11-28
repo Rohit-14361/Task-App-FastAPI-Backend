@@ -1,0 +1,5 @@
+pyjwt:- for jwt 
+pwdlib:- password hashing
+pip install "pwdlib[agron2]"
+alembic:- for migration
+fastapi-mail
